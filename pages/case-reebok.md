@@ -132,8 +132,6 @@ The focus was on making creative requirements easier to understand, feedback mor
 
 The work also reflects the direction in which my responsibilities developed: from hands-on creative execution towards a broader contribution to campaign delivery, collaboration and workflow improvement.
 
-### What this experience demonstrates
-
 - **Creative production:** translating campaign direction into digital assets and practical production requirements.
 - **Campaign delivery:** contributing across briefing, concept development, review, localisation, quality assurance and delivery.
 - **Cross-functional coordination:** working with Creative, Marketing, Production, UX/CX, regional stakeholders and external partners.
